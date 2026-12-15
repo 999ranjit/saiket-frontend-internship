@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: arial,sans-serif;
+    color: #333;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1976d2;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+}
+.nav-links a:hover{
+    text-decoration:underline;
+}
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+   background: linear-gradient(rgba(13,71,161,0.75), rgba(13,71,161,0.75)), url("gym.jpg");
+background-size: cover;
+background-position: center;
+    color: white;
+}
+.hero h1{
+    font-size: 44px;
+    margin-bottom: 15px;
+}
+.hero p{
+    font-size:20px;
+    margin-bottom: 30px;
+}
+button{
+    background-color: #f9a825;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+        border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s,transform 0.2s;
+}
+button:hover{
+    background-color: #f57f17;
+    transform:scale(1.05);
+
+}
+.features{
+    padding:60px 20px;
+    text-align: center;
+    background-color:#f2f2f2;
+
+}
+
+.cards{
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.card h3{
+    color: #1976d2;
+    margin-bottom: 10px;
+}
+.contact{
+    padding:60px 20px;
+    text-align:center;
+}
+.contact h2{
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+#contact-form{
+    max-width:450px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#contact-form input,
+#contact-form textarea{
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-family: Arial,sans-serif;
+}
+#contact-form textarea{
+    height: 120px;
+    resize: none;
+}
+#contact-form input:focus,
+#contact-form textarea:focus{
+    outline:none;
+    border-color: #1976d2;
+}
+#form-msg{
+    height: 20px;
+    font-size: 14px;
+
+}
+.error{
+    color: red;
+}
+.success{
+    color: green;
+}
+#contact-form button{
+    background-color: #1976d2;
+}
+#contact-form button:hover{
+    background-color: #0d47a1;
+}
+.footer{
+    background-color: #222;
+    color: white;
+    text-align:center;
+    padding: 20px;
+
+}
+@media (max-width:600px){
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+        padding:15px;
+    }
+    .hero h1{
+        font-size: 30px;
+    }
+    .hero{
+        padding: 60px 20px;
+    }
+}
